@@ -14,3 +14,5 @@ It contains several folders:
 - **subs** - raw subtitles / transcripts
 - **ontology** - original and enriched ontology (created by automatically adding subtypes to the original ontology)
 - **gold** - gold standards in various formats (csv, nif, etc).
+
+Depending on the evaluation task and the method you use for evaluation (by entity type, GERBIL, TAC, etc), the gold standard can include unlinked (NIL) entities or not.
